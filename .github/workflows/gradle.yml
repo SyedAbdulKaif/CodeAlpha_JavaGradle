@@ -9,7 +9,6 @@ on:
 
 jobs:
   build:
-
     runs-on: ubuntu-latest
 
     steps:
@@ -25,7 +24,7 @@ jobs:
       - name: Grant execute permission to Gradle Wrapper
         run: chmod +x gradlew
 
-            - name: Build and test with Gradle
+      - name: Build and test with Gradle
         run: ./gradlew clean build
 
       - name: Upload application JAR
@@ -33,3 +32,4 @@ jobs:
         with:
           name: task-manager-jar
           path: app/build/libs/*.jar
+
